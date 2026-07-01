@@ -1,0 +1,159 @@
+canonical_identifier: bkk:krp/KR6v0022/v1
+canonical_location: https://kanripo.org/bkk/KR6v0022/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 關於《禪藏》與敦煌禪籍的若干問題
+  identifiers:
+    alt_id:
+    - W01n0016
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0016.xml
+    old_id: ZW01n0016
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0022_000.yaml, hash: 'sha256:222c13f62b2b65ff5e803fba370f7e516a509f8849c922a36605746c4b63853e'}
+  - {seq: 1, filename: KR6v0022_001.yaml, hash: 'sha256:db6309af99c67c69b29fbdcabb2c1005b39dd0d0c062d0dbede2d5f86974b9ab'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0022_001.markers.yaml, hash: 'sha256:1b4d943f51865557df699085726e543efd9d8d6467925882ac2349ca8ccc2f9e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 15700
+  label: 關於《禪藏》與敦煌禪籍的若干問題
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-1
+    span:
+    - body
+    - 3
+    - 3
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-2
+    span:
+    - body
+    - 969
+    - 969
+  label: 一、《禪藏》是否真實存在
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-3
+    span:
+    - body
+    - 1962
+    - 1962
+  label: 二、《禪藏》是著述還是編輯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-4
+    span:
+    - body
+    - 2867
+    - 2867
+  label: 三、關於《禪藏》的名稱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-5
+    span:
+    - body
+    - 4242
+    - 4242
+  label: 四、關於《禪藏》的卷數與亡佚問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-6
+    span:
+    - body
+    - 8780
+    - 8780
+  label: 五、編輯宗旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-7
+    span:
+    - body
+    - 9302
+    - 9302
+  label: 六、取材標準
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-8
+    span:
+    - body
+    - 9642
+    - 9642
+  label: 七、編輯方法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-9
+    span:
+    - body
+    - 9982
+    - 9982
+  label: 八、結構體例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-10
+    span:
+    - body
+    - 11931
+    - 11931
+  label: 九、《禪藏》與敦煌禪籍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-11
+    span:
+    - body
+    - 14554
+    - 14554
+  label: 十、關於《禪藏》的復原
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0022_ZW_001-mulu-12
+    span:
+    - body
+    - 15106
+    - 15106
+  label: 後記
+  type: mulu
+  level: 1
+hash: sha256:7eb618305393681a11b566667cd3a5e71bc680439d6037daa40fc0dd91cd08e9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW

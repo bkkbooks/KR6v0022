@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0022/zw/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 關於《禪藏》與敦煌禪籍的若干問題
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0016.xml
+    old_id: ZW01n0016
+hash: sha256:222c13f62b2b65ff5e803fba370f7e516a509f8849c922a36605746c4b63853e
