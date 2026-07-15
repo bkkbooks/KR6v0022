@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0022/v1
 canonical_location: https://kanripo.org/bkk/KR6v0022/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 關於《禪藏》與敦煌禪籍的若干問題
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0022_000.yaml, hash: 'sha256:222c13f62b2b65ff5e803fba370f7e516a509f8849c922a36605746c4b63853e'}
-  - {seq: 1, filename: KR6v0022_001.yaml, hash: 'sha256:bc27e5c6a0e0a70690a3ecc7ad85de0cf763ca370e02e13dd7f0a654ad226275'}
+  - {seq: 1, filename: KR6v0022_001.yaml, hash: 'sha256:6e2923666510e14a9897e665a11500179a4cb722987e320432f3a3cd9113599e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0022_000.markers.yaml, hash: 'sha256:b6b488560f5be0fb8236683893c174fcdb3655ce925546619c480230ecce91aa'}
-  - {seq: 1, role: markers, filename: assets/KR6v0022_001.markers.yaml, hash: 'sha256:87a7648b5e953ff087391621ff6c386225a481e96c4ab0ee44664de8d2422619'}
+  - {seq: 1, role: markers, filename: assets/KR6v0022_001.markers.yaml, hash: 'sha256:032b43fc49e406c2a136bd3d2e7518384ddb624668b4b45cec675a2bf8d93c51'}
 table_of_contents:
 - ref:
     seq: 1
@@ -152,6 +152,9 @@ table_of_contents:
   label: 後記
   type: mulu
   level: 1
-hash: sha256:c901aaf0e08644610a273efd2255c104f3ddf9b6b1ac04f32adbd7449ffb80a8
+hash: sha256:448bd4856c8718442a64d336601acaff37e7f217d6f84f1fe19f3a191353230e
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
